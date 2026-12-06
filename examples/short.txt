@@ -1,0 +1,2 @@
+Insufficient observations
+Readings: 5 (need at least 144)

@@ -1,0 +1,4 @@
+Daily cycle
+Period: 24 hours
+Active hours (UTC): 08-19
+Quiet hours (UTC): 20-07
